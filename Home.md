@@ -4,6 +4,8 @@ Welcome to the winwin-hexo-editor wiki!
 
 - [ ] Improve user experience when loading/saving
 - [ ] Add save/delete/deploy confirmation
+- [ ] Search
+- [ ] Post sort
 
 ## FAQ
 
