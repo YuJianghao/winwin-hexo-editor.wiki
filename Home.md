@@ -5,6 +5,22 @@ Welcome to the winwin-hexo-editor wiki!
 - [ ] Improve user experience when loading/saving
 - [ ] Add save/delete/deploy confirmation
 
+## FAQ
+
+### **How to deploy service to custom server address?**
+
+First, finish all steps that deploy locally required.
+
+In every files at `./public` : replace every `http://localhost:5777` with your server address like `http://blabla.com`
+
+Leave a commet [here](https://github.com/YuJianghao/winwin-hexo-editor/issues/1) if the above mentioned solution not work.
+
+### **Why I can't deploy my hexo blog? / Why 503 error?**
+
+Hexo-editor help you configure neither `hexo deploy` command nor `git pull/push` nor any other CI command.You need to configure them manually.
+
+Hexo-editor simply run `hexo g -d` for deploy button, `git reset && git pull` for git sync button and `git add . && git commit && git push` for git save button!
+
 ## Release Notes
 
 ### v0.1.3
