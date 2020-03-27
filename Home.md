@@ -2,10 +2,11 @@ Welcome to the winwin-hexo-editor wiki!
 
 ## Incoming updates
 
-- [ ] Improve user experience when loading/saving
-- [ ] Add save/delete/deploy confirmation
+- [x] Improve user experience when loading/saving`v0.1.4`
+- [x] Add save/delete/deploy confirmation`v0.1.4`
 - [ ] Search
 - [ ] Post sort
+- [ ] Animation!
 
 ## FAQ
 
@@ -13,9 +14,11 @@ Welcome to the winwin-hexo-editor wiki!
 
 First, finish all steps that deploy locally required.
 
-In every files at `./public` : replace every `http://localhost:5777` with your server address like `http://blabla.com`
+Second, in every files at `./public` : replace every `http://localhost:5777` with your server address like `http://blabla.com`
 
-Leave a commet [here](https://github.com/YuJianghao/winwin-hexo-editor/issues/1) if the above mentioned solution not work.
+Third, deploy service.
+
+Leave a commet [here](https://github.com/YuJianghao/winwin-hexo-editor/issues/1) if the above mentioned solution does not work.
 
 ### **Why I can't deploy my hexo blog? / Why 503 error?**
 
@@ -40,6 +43,8 @@ Hexo-editor simply run `hexo g -d` for deploy button, `git reset && git pull` fo
 
 ### v0.1.4
 
+- Improve user experience when loading/saving
+- Add save/delete/deploy confirmation
 
 ### v0.1.3
 
