@@ -1,46 +1,51 @@
-Welcome to the winwin-hexo-editor wiki!
+欢迎
 
-## Incoming updates
+- [English](https://gitee.com/winwin_2011/winwin-hexo-editor/wikis/en/Home)
+- 中文
 
-- [x] Improve user experience when loading/saving`v0.1.4`
-- [x] Add save/delete/deploy confirmation`v0.1.4`
-- [ ] Easy install and update
-- [ ] Search
-- [ ] Post sort
-- [ ] Animation!
+## 计划更新
+
+- [x] 提升载入和保存时的用户体验`v0.1.4`
+- [x] 添加删除和同步确认`v0.1.4`
+- [ ] 一键安装和升级
+- [ ] 搜索
+- [ ] 排序
+- [ ] 动画!
 
 ## FAQ
 
-### **How to deploy service to custom server address?**
+### **怎么部署到自定义地址?**
 
+首先，完成所有本地运行需要的步骤
 First, finish all steps that deploy locally required.
 
-Second, in every files at `./public` : replace every `http://localhost:5777` with your server address like `http://blabla.com`
+在./public路径下将每一个文件的http://localhost:5777替换为你自己的服务地址（服务地址的结构应该看起来和http://blabla.com差不多）
 
-Third, deploy service.
+最后，部署服务。
 
-Leave a commet [here](https://github.com/YuJianghao/winwin-hexo-editor/issues/1) if the above mentioned solution does not work.
+如果还有疑问请发起一个issue
 
-### **Why I can't deploy my hexo blog? / Why 503 error?**
+### **为什么我不能部署博客？503错误？**
 
-Hexo-editor help you configure neither `hexo deploy` command nor `git pull/push` nor any other CI command.You need to configure them manually.
+Hexo-editor仅仅帮你运行`hexo deploy`和`git pull/push`，以此来完成部署和同步工作，你需要自行配置这几个命令。以下是操作和命令的对照表
 
-Hexo-editor simply run `hexo g -d` for deploy button, `git reset && git pull` for git sync button and `git add . && git commit && git push` for git save button!
+部署：`hexo g -d`
+同步到git：`git add . && git commit && git push`
 
-## Release Notes
+## 更新日志
 
 ### v0.1.7
 
-- fix hexoRoot bug
+- 修复hexoRoot bug
 
 ### v0.1.6
 
-- update docs
-- add baidu analytic
+- 更新文档
+- 添加百度统计
 
 ### v0.1.5
 
-- Add refresh token
+- 添加refresh_token
 
 ### v0.1.4
 
@@ -50,16 +55,16 @@ Hexo-editor simply run `hexo g -d` for deploy button, `git reset && git pull` fo
 
 - hexo-editor-client`v0.1.3`
 - hexo-editor-server`v0.1.6`
-- update docs
+- 更新文档
 
-## Release Notes of hexo-editor-client
+## hexo-editor-client的更新日志
 
 ### v0.1.4
 
-- Improve user experience when loading/saving
-- Add save/delete/deploy confirmation
+- 提升载入和保存时的用户体验
+- 添加删除和同步确认
 
 ### v0.1.3
 
-- fix dependence losing
-- update docs
+- 修复依赖缺失
+- 更新文档
