@@ -29,16 +29,22 @@ Hexo-editor simply run `hexo g -d` for deploy button, `git reset && git pull` fo
 
 ## Release Notes
 
+### v0.1.7
+
+- fix hexoRoot bug
+
+### v0.1.6
+
+- update docs
+- add baidu analytic
+
 ### v0.1.5
 
-- hexo-editor-client`v0.1.4`
-- hexo-editor-server`v0.1.6`
 - Add refresh token
 
 ### v0.1.4
 
 - hexo-editor-client`v0.1.4`
-- hexo-editor-server`v0.1.6`
 
 ### v0.1.3
 
