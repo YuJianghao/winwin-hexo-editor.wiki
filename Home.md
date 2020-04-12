@@ -19,7 +19,7 @@
 首先，完成所有本地运行需要的步骤
 First, finish all steps that deploy locally required.
 
-在./public路径下将每一个文件的http://localhost:5777替换为你自己的服务地址（服务地址的结构应该看起来和http://blabla.com差不多）
+在`./public`路径下将每一个文件的`http://localhost:5777`替换为你自己的服务地址（服务地址的结构应该看起来和`http://blabla.com`差不多）
 
 最后，部署服务。
 
